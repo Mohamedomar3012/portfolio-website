@@ -1,0 +1,203 @@
+import React from "react";
+
+// Portfolio.jsx — generated from your PDF
+// Built with React + Tailwind. Replace placeholders with your own images/logos if you like.
+
+const projects = [
+  {
+    id: 1,
+    title: "Network & Cybersecurity Training Projects",
+    description:
+      "Built and configured small office LANs using Cisco Packet Tracer and GNS3. Implemented VLANs, DHCP, and Access Control Lists to manage and secure network traffic.",
+    tags: ["Cisco", "VLANs", "ACLs"],
+    img: "https://via.placeholder.com/800x450?text=Training+Projects",
+    link: "#",
+  },
+  {
+    id: 2,
+    title: "Small Business Network Setup",
+    description:
+      "Configured router & switch, created VLANs, and applied ACLs to build a secure network for 20 employees.",
+    tags: ["SMB", "Routing", "Security"],
+    img: "https://via.placeholder.com/800x450?text=Business+Setup",
+    link: "#",
+  },
+  {
+    id: 3,
+    title: "Cybersecurity Awareness Training",
+    description:
+      "Conducted sessions on phishing and safe internet practices, resulting in improved employee awareness and fewer incidents.",
+    tags: ["Training", "Awareness", "Phishing"],
+    img: "https://via.placeholder.com/800x450?text=Awareness+Training",
+    link: "#",
+  },
+];
+
+const resume = [
+  {
+    id: 1,
+    role: "Bachelor of Electrical & Computer Engineering",
+    company: "Menoufia University — Shiben-Elkom",
+    date: "2022 - 2027",
+    bullets: ["Studying Electrical & Computer Engineering with a focus on networks and security."],
+  },
+  {
+    id: 2,
+    role: "Network & Cybersecurity Projects",
+    company: "Academic & Freelance",
+    date: "2023 - Present",
+    bullets: [
+      "Designed and configured LANs using Cisco tools.",
+      "Applied VLANs, DHCP, and ACLs for traffic management.",
+      "Implemented awareness sessions for phishing and email security.",
+    ],
+  },
+];
+
+function IconMail() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      className="h-5 w-5 inline-block mr-2"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth={2}
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m0 8a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h14a2 2 0 012 2v8z"
+      />
+    </svg>
+  );
+}
+
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-900">
+      <header className="max-w-5xl mx-auto p-6 flex items-center justify-between">
+        <div>
+          <h1 className="text-2xl sm:text-3xl font-extrabold">Mohamed Omar</h1>
+          <p className="text-sm text-gray-600">Network & Cybersecurity Specialist</p>
+        </div>
+        <nav className="space-x-4 hidden md:block">
+          <a href="#projects" className="text-sm hover:underline">Projects</a>
+          <a href="#resume" className="text-sm hover:underline">Resume</a>
+          <a href="#contact" className="text-sm hover:underline">Contact</a>
+          <a
+            href="/Portfolio-Presentation.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="ml-4 inline-block px-4 py-2 rounded-lg bg-slate-900 text-white text-sm"
+          >Download PDF</a>
+        </nav>
+      </header>
+
+      <main className="max-w-5xl mx-auto p-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* Hero */}
+        <section className="md:col-span-2 bg-white rounded-2xl shadow-md p-8">
+          <div className="flex items-start gap-6">
+            <img
+              src="https://via.placeholder.com/180x180?text=Photo"
+              alt="Your photo"
+              className="w-40 h-40 rounded-xl object-cover ring-2 ring-slate-200"
+            />
+            <div>
+              <h2 className="text-3xl font-bold">About Me</h2>
+              <p className="mt-3 text-gray-700 leading-relaxed">
+                I am Mohamed Omar, a passionate Network and Cybersecurity specialist with a strong background in IT infrastructure. I hold a CCNA certification and have hands-on experience in setting up and securing networks. My goal is to deliver reliable and secure solutions that help businesses protect their data and improve efficiency.
+              </p>
+
+              <div className="mt-6 text-sm text-gray-600">
+                <strong>Skills:</strong>
+                <span className="ml-2">Network Design · Cisco Routers & Switches · VLANs & ACLs · Firewalls · Troubleshooting · Cybersecurity Awareness</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Quick contact */}
+        <aside className="bg-white rounded-2xl shadow-md p-6">
+          <h3 className="font-semibold">Contact</h3>
+          <p className="mt-2 text-sm text-gray-600">Open to freelance and full-time roles.</p>
+          <a
+            href="mailto:kandel.omar3012@gmail.com"
+            className="mt-4 inline-flex items-center px-4 py-2 rounded-lg bg-slate-900 text-white"
+          >
+            <IconMail />Email me
+          </a>
+
+          <div className="mt-6 text-sm text-gray-600 space-y-2">
+            <div><strong>Email:</strong> kandel.omar3012@gmail.com</div>
+            <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mohamed-omar-300876294/" target="_blank" className="underline">linkedin.com/in/mohamed-omar</a></div>
+            <div><strong>Upwork:</strong> <a href="https://www.upwork.com/freelancers/~0166b87bdd586a5784?mp_source=share" target="_blank" className="underline">Upwork Profile</a></div>
+          </div>
+        </aside>
+
+        {/* Projects */}
+        <section id="projects" className="md:col-span-3">
+          <h2 className="text-xl font-semibold mb-4">Selected Projects</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {projects.map((p) => (
+              <article key={p.id} className="bg-white rounded-xl shadow-sm overflow-hidden">
+                <img src={p.img} alt={p.title} className="w-full h-40 object-cover" />
+                <div className="p-4">
+                  <h3 className="font-semibold">{p.title}</h3>
+                  <p className="text-sm text-gray-600 mt-2">{p.description}</p>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {p.tags.map((t) => (
+                      <span key={t} className="text-xs px-2 py-1 rounded-md border border-slate-200">{t}</span>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* Resume */}
+        <section id="resume" className="md:col-span-3 bg-white rounded-2xl p-6 shadow-sm mt-6">
+          <h2 className="text-xl font-semibold mb-4">Education & Experience</h2>
+          <div className="space-y-4">
+            {resume.map((r) => (
+              <div key={r.id} className="border-l-2 border-slate-200 pl-4">
+                <div className="flex items-baseline justify-between">
+                  <h3 className="font-semibold">{r.role} — {r.company}</h3>
+                  <span className="text-sm text-gray-500">{r.date}</span>
+                </div>
+                <ul className="mt-2 ml-2 list-disc text-sm text-gray-700">
+                  {r.bullets.map((b, i) => (
+                    <li key={i}>{b}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Contact */}
+        <section id="contact" className="md:col-span-3 bg-white rounded-2xl p-6 shadow-sm mt-6">
+          <h2 className="text-xl font-semibold mb-4">Get in touch</h2>
+          <form
+            action="https://formspree.io/f/yourid"
+            method="POST"
+            className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4"
+          >
+            <input name="name" placeholder="Your name" required className="col-span-1 border rounded-lg px-3 py-2" />
+            <input name="email" placeholder="Email" type="email" required className="col-span-1 border rounded-lg px-3 py-2" />
+            <input name="subject" placeholder="Subject" className="col-span-1 sm:col-span-2 border rounded-lg px-3 py-2" />
+            <textarea name="message" placeholder="Your message" rows={5} required className="col-span-1 sm:col-span-2 border rounded-lg px-3 py-2" />
+            <div className="col-span-1 sm:col-span-2">
+              <button type="submit" className="inline-block px-5 py-2 rounded-lg bg-slate-900 text-white">Send message</button>
+            </div>
+          </form>
+        </section>
+
+        <footer className="md:col-span-3 text-center text-sm text-gray-500 mt-6 mb-8">
+          © {new Date().getFullYear()} Mohamed Omar — Built with React + Tailwind
+        </footer>
+      </main>
+    </div>
+  );
+}
